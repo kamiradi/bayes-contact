@@ -2,14 +2,11 @@ import { WebViewer } from "@rerun-io/web-viewer";
 
 const rrd =
   new URLSearchParams(location.search).get("url") ||
-  "https://raw.githubusercontent.com/rerun-io/webpage_example/main/recordings/dna_structure.rrd";
-const rbl =
-  new URLSearchParams(location.search).get("url") ||
-  "https://raw.githubusercontent.com/rerun-io/webpage_example/main/recordings/dna_structure.rbl";
+  "https://raw.githubusercontent.com/kamiradi/bayes-contact/main/recordings/vision_inference_exp2.rrd";
 const parent = document.getElementById("demo");
 
 const viewer = new WebViewer();
-viewer.start([rrd, rbl], parent, {});
+viewer.start(rrd, parent, {});
 
 // This shows how you can utilize callbacks (see: https://rerun.io/docs/howto/integrations/embed-web#callbacks)
 
